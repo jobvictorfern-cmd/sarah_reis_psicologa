@@ -395,3 +395,17 @@ a,button,summary,details,svg,i{-webkit-tap-highlight-color:transparent}
 @media(min-width:1301px){header.wrap{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}header.wrap #nav{justify-content:center}header.wrap .tools{justify-self:end}}
 
 header.wrap{border-bottom:0}
+
+/* Página de contato */
+.contact{align-items:center;gap:clamp(2.5rem,7vw,7rem)}
+.contact .copy{min-width:0}
+.contact .copy>p{max-width:47ch}
+.contact .copy>.cta{margin-top:1.8rem;padding-inline:1.6rem;box-shadow:0 8px 24px #83453122}
+.contact h2{font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:var(--clay);margin:2.5rem 0 .9rem}
+.contact .direct{gap:0;border-top:1px solid var(--hairline)}
+.contact .direct a{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:none;min-height:3.7rem;padding:.75rem 0;border-bottom:1px solid var(--hairline);text-decoration:none;overflow-wrap:anywhere}
+.contact .direct a::after{content:'↗';color:var(--clay);padding-left:1rem;flex:none}
+.contact .related{display:flex;flex-wrap:wrap;gap:1rem 1.8rem;margin-top:1.75rem}
+.contact .related .how{margin:0}
+.contact>img{border-radius:.5rem;box-shadow:1rem 1rem 0 #e8ded2}
+@media(max-width:740px){.contact{gap:2.5rem}.contact .copy>.cta{width:100%}.contact h2{margin-top:2rem}.contact>img{box-shadow:.55rem .55rem 0 #e8ded2}}
