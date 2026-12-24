@@ -122,6 +122,8 @@ figcaption{display:flex;justify-content:space-between;color:var(--slate);margin-
 .selector,.thumbs,.gallery-controls{display:flex;align-items:center;gap:.75rem}
 .selector{justify-content:space-between;margin-top:1.5rem}
 .thumbs img{width:clamp(3rem,5.7vw,6rem);aspect-ratio:1.18;object-fit:cover}
+.thumbs{flex-wrap:wrap;min-width:0}
+.gallery>img,.thumbs img,.album noscript img{filter:sepia(.12) saturate(.88)}
 .thumbs button{opacity:.68}
 .thumbs button:hover,.thumbs button[aria-pressed=true]{opacity:1}
 .thumbs button[aria-pressed=true]{outline:2px solid var(--clay);outline-offset:3px}
