@@ -21,8 +21,8 @@ h2 em{color:var(--clay)}
 h3{color:var(--wine);margin-bottom:.32em}
 .wrap{width:calc(100% - 2 * var(--gutter));max-width:82rem;margin-inline:auto}
 .symbols{position:absolute;height:0;width:0}
-.skip{position:fixed;top:-6rem;left:1rem;background:white;padding:1rem;z-index:20}
-.skip:focus{top:1rem}
+
+
 .cover{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(106deg,#321b14,#593628 51%,#ae9384);color:var(--light)}
 .portrait{position:absolute;z-index:-3;right:0;top:0;width:57%;height:100%;object-fit:cover;object-position:50% 32%;mask-image:linear-gradient(90deg,transparent,#000 36%)}
 .cover:before,.cover:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-2}
