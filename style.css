@@ -350,3 +350,12 @@ html,body{overflow-x:clip}
 /* Miniaturas mais compactas, preservando três imagens e meia visíveis. */
 .office .thumbs{flex:0 1 80%;width:80%}
 @media(max-width:740px){.office .thumbs{flex:none;width:85%}}
+
+.office-map{min-width:0;overflow:hidden;border-radius:.4rem;min-height:19rem}
+.office-map iframe{display:block;border:0;width:100%;height:100%;min-height:19rem}
+.office-route-links{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0 1rem}
+.office-route-links a{display:inline-flex;align-items:center;min-height:44px;padding:.65rem 1rem;border:1px solid var(--clay);border-radius:2rem;color:var(--wine);font-size:.9rem}
+.office-route-links a:hover{background:var(--wine);border-color:var(--wine);color:var(--light)}
+.office-location-copy small{color:var(--slate)}
+@media(max-width:740px){.office-map,.office-map iframe{min-height:16rem}}
+
