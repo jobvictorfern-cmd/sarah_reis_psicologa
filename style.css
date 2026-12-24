@@ -343,3 +343,6 @@ html,body{overflow-x:clip}
 .office .thumbs img{width:100%}
 @media(prefers-reduced-motion:reduce){.office .thumbs{scroll-behavior:auto}}
 
+
+/* Tratamento uniforme das fotos do consultório. */
+.office .gallery>img,.office .thumbs img,.office .album noscript img{filter:sepia(.18) saturate(.82) contrast(.96) brightness(1.02)}
