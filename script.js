@@ -7,7 +7,7 @@ const translations = {
     message:'Hello, Sarah! I’d like to know more about your services and availability.',
     skip:'Skip to content', role:'Clinical psychologist', nav:'Main navigation', services:'Services', about:'About me', office:'The practice', faq:'FAQs', contact:'Contact', menu:'Menu', language:'Language',
     portrait:'Sarah Reis, clinical psychologist, smiling in a wooden armchair',
-    lead:'Where do I go', accent:'from here?',
+    lead:'Look within yourself', accent:'from here?',
     intro:'Career guidance for young people and psychotherapy for adults facing separation, questions of meaning or a change in direction.',
     cta:'Talk to Sarah', how:'How it works',
     career:'Career choices', youngTitle:'“What if I choose the wrong degree?”',
@@ -37,7 +37,7 @@ const translations = {
     message:'¡Hola, Sarah! Me gustaría saber más sobre las consultas y los horarios disponibles.',
     skip:'Ir al contenido', role:'Psicóloga clínica', nav:'Menú principal', services:'Servicios', about:'Sobre mí', office:'Consultorio', faq:'Preguntas', contact:'Contacto', menu:'Menú', language:'Idioma',
     portrait:'Sarah Reis, psicóloga clínica, sonriendo en un sillón',
-    lead:'¿Y ahora, cuál es', accent:'el siguiente paso?',
+    lead:'Mira hacia ti', accent:'el siguiente paso?',
     intro:'Orientación profesional para jóvenes y psicoterapia para adultos que atraviesan una separación, una crisis existencial o un cambio de rumbo.',
     cta:'Hablar con Sarah', how:'Cómo funciona',
     career:'Elegir una carrera', youngTitle:'«¿Y si me equivoco de carrera?»',
@@ -67,7 +67,7 @@ const translations = {
     message:'Bonjour Sarah, j’aimerais en savoir plus sur les consultations et vos disponibilités.',
     skip:'Aller au contenu', role:'Psychologue clinicienne', nav:'Menu principal', services:'Consultations', about:'À propos', office:'Le cabinet', faq:'Questions', contact:'Contact', menu:'Menu', language:'Langue',
     portrait:'Sarah Reis, psychologue clinicienne, souriante dans un fauteuil',
-    lead:'Et maintenant,', accent:'quelle voie suivre ?',
+    lead:'Regardez en vous', accent:'quelle voie suivre ?',
     intro:'Orientation professionnelle pour les jeunes et psychothérapie pour les adultes qui vivent une séparation, une crise existentielle ou un changement de cap.',
     cta:'Écrire à Sarah', how:'Comment ça marche',
     career:'Choix de carrière', youngTitle:'« Et si je me trompais de voie ? »',
@@ -170,6 +170,9 @@ const pages = {
     "contactGuide": "Vous pouvez demander les horaires et les tarifs par WhatsApp, téléphone ou e-mail. Gardez les détails personnels pour la séance."
   }
 };
+Object.assign(translations.en,{exploreKicker:'Keep exploring',exploreTitle:'Discover more about my work'});
+Object.assign(translations.es,{exploreKicker:'Sigue explorando',exploreTitle:'Descubre más sobre mi trabajo'});
+Object.assign(translations.fr,{exploreKicker:'Poursuivez votre découverte',exploreTitle:'Découvrez mon travail'});
 for (const [language,strings] of Object.entries(pages)) Object.assign(translations[language],strings);
 
 // Mantém os atalhos compartilhados antes da divisão do site.
