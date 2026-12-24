@@ -30,7 +30,7 @@ h3{color:var(--wine);margin-bottom:.32em}
 .cover:after{background:url(images/grao.svg);opacity:.075;mix-blend-mode:soft-light}
 .thread{position:absolute;bottom:-1px;right:0;width:min(42%,48rem);z-index:-1;pointer-events:none}
 header,nav,.logo,.tools,#language,.outline,.actions,.cta{display:flex;align-items:center}
-header{color:var(--wine);height:clamp(5.6rem,7vw,7.1rem);justify-content:space-between;border-bottom:1px solid var(--hairline);position:relative;z-index:4;gap:1rem}
+header{color:var(--wine);height:clamp(5.2rem,6vw,6rem);justify-content:space-between;border-bottom:1px solid var(--hairline);position:relative;z-index:4;gap:1rem}
 .logo{gap:.9rem;text-transform:uppercase;font:1.5rem/1 var(--font);letter-spacing:.115em;white-space:nowrap}
 .logo small{display:block;font:400 .66rem/1 var(--font);letter-spacing:.21em;margin-top:.48rem}
 footer .logo img{filter:brightness(0) invert(94%) sepia(12%) saturate(515%)}
