@@ -359,3 +359,5 @@ html,body{overflow-x:clip}
 .office-location-copy small{color:var(--slate)}
 @media(max-width:740px){.office-map,.office-map iframe{min-height:16rem}}
 
+
+a,button,summary{-webkit-tap-highlight-color:transparent}
