@@ -382,3 +382,5 @@ html,a,button,summary,details,svg,i{-webkit-tap-highlight-color:transparent}
 html{-webkit-tap-highlight-color:transparent}
 a,button,summary,details,svg,i{-webkit-tap-highlight-color:transparent}
 
+
+@media(max-width:740px){footer .footer-pages{display:none}}
