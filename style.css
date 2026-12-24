@@ -311,3 +311,26 @@ html{scrollbar-width:thin;scrollbar-color:#834531 #e8ded2}
 ::-webkit-scrollbar-thumb:hover{background:#5c2d22}
 ::-webkit-scrollbar-corner{background:#e8ded2}
 
+
+/* Galeria e espaço para o perfil no Google. */
+.office .selector{align-items:flex-end;gap:1.25rem;margin-top:1rem}
+.office .thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;flex:1}
+.office .thumbs button{width:100%;border-radius:.35rem;overflow:hidden;outline-offset:2px}
+.office .thumbs img{width:100%;aspect-ratio:1.35;object-fit:cover}
+.office .gallery>img{border-radius:.4rem}
+.office .gallery figcaption{margin-top:.7rem;color:var(--slate);font-size:.9rem}
+.office-google{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;background:var(--ivory);padding:clamp(2rem,4vw,4rem);margin-bottom:clamp(4rem,7vw,7rem);border-radius:.5rem}
+.office-google h2{font-size:clamp(1.8rem,3vw,2.8rem)}
+.office-google-kicker,.office-google-link>span{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin-bottom:.75rem}
+.office-google-link{display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;border-left:1px solid var(--hairline);padding-left:2rem}
+.office-google-link a{color:var(--wine);border-bottom:1px solid var(--clay);padding-bottom:.3rem}
+.office-google-link small{color:var(--slate);line-height:1.5}
+@media(max-width:740px){.office .selector{flex-direction:column;align-items:stretch}.office .gallery-controls{justify-content:flex-end}.office-google{grid-template-columns:1fr;gap:1.5rem}.office-google-link{border-left:0;border-top:1px solid var(--hairline);padding:1.5rem 0 0}}
+/* Mantém a galeria e o cartão dentro da largura disponível. */
+.office .album,.office .selector,.office .thumbs,.office-google>*{min-width:0;max-width:100%}
+.office .selector{width:100%}
+.office .thumbs{width:100%}
+.office .thumbs button{min-width:0}
+.office-google-link a{overflow-wrap:anywhere}
+@media(max-width:740px){.office .selector{display:flex}.office .thumbs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
