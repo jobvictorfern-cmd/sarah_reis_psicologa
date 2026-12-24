@@ -346,3 +346,7 @@ html,body{overflow-x:clip}
 
 /* Tratamento uniforme das fotos do consultório. */
 .office .gallery>img,.office .thumbs img,.office .album noscript img{filter:sepia(.18) saturate(.82) contrast(.96) brightness(1.02)}
+
+/* Miniaturas mais compactas, preservando três imagens e meia visíveis. */
+.office .thumbs{flex:0 1 80%;width:80%}
+@media(max-width:740px){.office .thumbs{flex:none;width:85%}}
