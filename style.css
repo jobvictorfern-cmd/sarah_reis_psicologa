@@ -503,3 +503,12 @@ header.wrap::before{border-bottom:0}
  .steps .step-title{font-size:.92rem}
  .steps .step-copy{font-size:.86rem}
 }
+
+/* Mantém cada etapa legível quando a explicação ocupa mais de uma linha. */
+.steps .conversation-steps li{grid-template-columns:1.55rem minmax(0,1fr);grid-template-areas:"number title" ". copy";align-items:start;gap:.18rem .65rem}
+.steps .step-number{grid-area:number;padding-top:.12rem}
+.steps .step-title{grid-area:title}
+.steps .step-copy{grid-area:copy}
+@media(max-width:740px){
+  .steps .conversation-steps li{grid-template-columns:1.45rem minmax(0,1fr);gap:.18rem .55rem}
+}
