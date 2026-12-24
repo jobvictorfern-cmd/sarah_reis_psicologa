@@ -334,3 +334,12 @@ html{scrollbar-width:thin;scrollbar-color:#834531 #e8ded2}
 .office-google-link a{overflow-wrap:anywhere}
 @media(max-width:740px){.office .selector{display:flex}.office .thumbs{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
+
+/* Evita que elementos de largura total criem rolagem horizontal. */
+html,body{overflow-x:clip}
+/* Faixa de miniaturas sincronizada com a foto selecionada. */
+.office .thumbs{display:flex;flex-wrap:nowrap;overflow:hidden;gap:.65rem;align-items:stretch}
+.office .thumbs button{flex:0 0 calc((100% - 1.625rem) / 3.5)}
+.office .thumbs img{width:100%}
+@media(prefers-reduced-motion:reduce){.office .thumbs{scroll-behavior:auto}}
+
