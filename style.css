@@ -438,3 +438,5 @@ body[data-page="home"] header.wrap:not(.header-light)::before{background:transpa
 @media(max-width:740px){body[data-page="home"]{--home-header-height:4.75rem}}
 
 body[data-page="home"] header.wrap:not(.header-light)::before{background:linear-gradient(to bottom,rgba(36,19,13,.5),transparent)}
+
+header.wrap::before{border-bottom:0}
