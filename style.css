@@ -429,3 +429,12 @@ body[data-page="home"] header.header-light{color:var(--wine)}
 body[data-page="home"] header.header-light::before{background:var(--paper);border-color:var(--hairline)}
 body[data-page="home"] header.header-light .brand-mark img{filter:none}
 @media(min-width:1021px){body[data-page="home"] header:not(.header-light) #nav a[aria-current]{color:var(--peach)}}
+
+/* O hero se estende atrás do cabeçalho na página inicial. */
+body[data-page="home"]{--home-header-height:clamp(5.2rem,6vw,6rem)}
+body[data-page="home"] .cover{margin-top:calc(-1 * var(--home-header-height));padding-top:var(--home-header-height)}
+body[data-page="home"] header.wrap:not(.header-light)::before{background:transparent}
+@media(max-width:1020px){body[data-page="home"]{--home-header-height:5rem}}
+@media(max-width:740px){body[data-page="home"]{--home-header-height:4.75rem}}
+
+body[data-page="home"] header.wrap:not(.header-light)::before{background:linear-gradient(to bottom,rgba(36,19,13,.5),transparent)}
