@@ -8,8 +8,8 @@
   <meta name="theme-color" content="#41251b">
   <link rel="icon" href="images/simbolo.svg">
   <link rel="preload" href="fonts/DMSans_400Regular.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="style.css?v=13">
-  <script defer src="script.js?v=11"></script>
+  <link rel="stylesheet" href="style.css?v=14">
+  <script defer src="script.js?v=14"></script>
 </head>
 <body data-page="office" id="inicio">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -84,14 +84,14 @@
     </section>
     <section class="wrap office-google" aria-labelledby="google-title">
       <div class="office-location-copy">
-        <p class="office-google-kicker">Como chegar</p>
-        <h2 id="google-title">Encontre no mapa</h2>
-        <p>Prévia com o Salvador Shopping. O endereço do consultório será adicionado aqui.</p>
+        <p class="office-google-kicker" data-t="mapKicker">Como chegar</p>
+        <h2 id="google-title" data-t="mapTitle">Encontre no mapa</h2>
+        <p data-t="mapPreview">Prévia com o Salvador Shopping. O endereço do consultório será adicionado aqui.</p>
         <div class="office-route-links">
-          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Salvador+Shopping%2C+Salvador+BA" target="_blank" rel="noopener noreferrer">Traçar rota no Google Maps ↗</a>
-          <a href="https://www.waze.com/ul?q=Salvador%20Shopping%2C%20Salvador%20BA&amp;navigate=yes" target="_blank" rel="noopener noreferrer">Traçar rota no Waze ↗</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Salvador+Shopping%2C+Salvador+BA" target="_blank" rel="noopener noreferrer" data-t="routeGoogle">Traçar rota no Google Maps ↗</a>
+          <a href="https://www.waze.com/ul?q=Salvador%20Shopping%2C%20Salvador%20BA&amp;navigate=yes" target="_blank" rel="noopener noreferrer" data-t="routeWaze">Traçar rota no Waze ↗</a>
         </div>
-        <small>Local de exemplo: não indica o endereço do consultório.</small>
+        <small data-t="mapDisclaimer">Local de exemplo: não indica o endereço do consultório.</small>
       </div>
       <div class="office-map"><iframe title="Mapa de exemplo: Salvador Shopping" src="https://maps.google.com/maps?q=Salvador%20Shopping%2C%20Salvador%20BA&amp;output=embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
     </section>
