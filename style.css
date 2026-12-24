@@ -361,3 +361,5 @@ html,body{overflow-x:clip}
 
 
 a,button,summary{-webkit-tap-highlight-color:transparent}
+
+html,a,button,summary,details,svg,i{-webkit-tap-highlight-color:transparent}
