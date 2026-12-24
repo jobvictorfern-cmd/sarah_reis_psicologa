@@ -230,6 +230,8 @@ function showPhoto(index) {
   image.alt = selected.getAttribute('aria-label');
   $('.gallery figcaption').textContent = image.alt;
   thumbs.forEach(btn => btn.setAttribute('aria-pressed',String(btn === selected)));
+  const strip = selected.parentElement;
+  strip.scrollTo({left: strip.scrollLeft + selected.getBoundingClientRect().left - strip.getBoundingClientRect().left, behavior: 'smooth'});
 }
 if (thumbs.length) {
   $('.selector').hidden = $('.gallery-controls').hidden = false;
