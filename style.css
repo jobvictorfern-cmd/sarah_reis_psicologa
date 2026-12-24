@@ -453,3 +453,23 @@ header.wrap::before{border-bottom:0}
 }
 
 @media(max-width:740px){.office .thumbs button[aria-pressed=true]{outline:2px solid var(--clay);outline-offset:-2px;box-shadow:none}.office .thumbs button[aria-pressed=true] img{position:static;z-index:auto}}
+
+/* Rodapé mais compacto e alinhado no celular. */
+@media(max-width:740px){
+  footer{padding-block:2.75rem calc(2rem + env(safe-area-inset-bottom))}
+  footer .foot{gap:1.6rem}
+  footer .foot>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 0 1.25rem;border-bottom:1px solid rgba(245,222,203,.2)}
+  footer .logo{font-size:1rem;gap:.55rem}
+  footer .logo img{width:2.4rem;height:2.4rem;object-fit:contain}
+  footer .logo small{font-size:.55rem;letter-spacing:.15em;margin-top:.36rem}
+  footer p{margin:0;font-size:.78rem;white-space:nowrap}
+  footer .foot>div:last-child h2{margin-bottom:.85rem}
+  footer .direct{gap:.3rem}
+  footer .direct a{display:flex;align-items:center;min-height:2.75rem}
+  footer .direct a[href^="mailto:"]{font-size:.88rem;color:rgba(255,245,235,.86)}
+}
+@media(max-width:360px){
+  footer .logo{font-size:.92rem;gap:.4rem}
+  footer .logo img{width:2.15rem;height:2.15rem}
+  footer p{font-size:.73rem}
+}
