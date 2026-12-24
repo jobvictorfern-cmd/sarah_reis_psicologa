@@ -419,3 +419,13 @@ header.wrap{border-bottom:0}
 .contact .direct a:focus-visible,.contact .related a:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
 
 header.wrap,header.wrap::before{background:transparent}
+
+/* O cabeçalho acompanha o hero e adapta o contraste durante a rolagem. */
+header.wrap::before{background:var(--paper);transition:background-color .3s,border-color .3s}
+body[data-page="home"] header.wrap{color:var(--light);transition:color .3s}
+body[data-page="home"] header.wrap::before{background:#3c2119;border-color:transparent}
+body[data-page="home"] header .brand-mark img{filter:brightness(0) invert(94%) sepia(12%) saturate(515%);transition:filter .3s}
+body[data-page="home"] header.header-light{color:var(--wine)}
+body[data-page="home"] header.header-light::before{background:var(--paper);border-color:var(--hairline)}
+body[data-page="home"] header.header-light .brand-mark img{filter:none}
+@media(min-width:1021px){body[data-page="home"] header:not(.header-light) #nav a[aria-current]{color:var(--peach)}}

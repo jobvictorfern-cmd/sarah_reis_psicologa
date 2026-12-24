@@ -305,3 +305,13 @@ document.addEventListener('keydown', event => {
   showPanel(null);
 });
 matchMedia('(max-width:1020px)').addEventListener?.('change', () => showPanel(null));
+
+// Ajusta o contraste do cabeçalho quando sai do hero.
+if (page === 'home') {
+  const header = document.querySelector('header.wrap');
+  const hero = document.querySelector('.cover');
+  const updateHeaderContrast = () => header.classList.toggle('header-light', hero.getBoundingClientRect().bottom <= header.getBoundingClientRect().bottom);
+  updateHeaderContrast();
+  window.addEventListener('scroll', updateHeaderContrast, {passive:true});
+  window.addEventListener('resize', updateHeaderContrast);
+}
