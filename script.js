@@ -179,6 +179,9 @@ Object.assign(translations.fr,{homeIntro:'Psychologue jungienne à sensibilité 
 Object.assign(translations.en,{homeIntro1:'Jungian psychologist with a humanistic outlook.',homeIntro2:'My work is centered on the person.',homeIntro3:'I believe in the capacity to find meaning in one’s own life.'});
 Object.assign(translations.es,{homeIntro1:'Psicóloga junguiana con una visión humanista.',homeIntro2:'Mi atención se centra en la persona.',homeIntro3:'Creo en la capacidad de dar sentido a la propia vida.'});
 Object.assign(translations.fr,{homeIntro1:'Psychologue jungienne à sensibilité humaniste.',homeIntro2:'Mon accompagnement est centré sur la personne.',homeIntro3:'Je crois en la capacité de donner un sens à sa propre vie.'});
+Object.assign(translations.en,{freeConsult:'Free 30-minute first consultation',freeConsultText:'A first meeting to talk about what brought you here and answer your questions about the sessions.'});
+Object.assign(translations.es,{freeConsult:'Primera consulta gratuita de 30 minutos',freeConsultText:'Un primer encuentro para hablar de lo que te trae aquí y aclarar tus dudas sobre la atención.'});
+Object.assign(translations.fr,{freeConsult:'Première consultation gratuite de 30 minutes',freeConsultText:'Un premier échange pour parler de ce qui vous amène et répondre à vos questions sur les consultations.'});
 for (const [language,strings] of Object.entries(pages)) Object.assign(translations[language],strings);
 
 // Mantém os atalhos compartilhados antes da divisão do site.
