@@ -8,8 +8,8 @@
   <meta name="theme-color" content="#41251b">
   <link rel="icon" href="images/simbolo.svg">
   <link rel="preload" href="fonts/DMSans_400Regular.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="style.css?v=34">
-  <script defer src="script.js?v=28"></script>
+  <link rel="stylesheet" href="style.css?v=35">
+  <script defer src="script.js?v=32"></script>
 </head>
 <body data-page="services" id="inicio">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -84,14 +84,15 @@
           <img class="reading" src="images/sarah-leitura-original.webp" loading="lazy" width="2560" height="1707" alt="Sarah com o livro Eros e Psiquê" data-alt="read">
         </div>
         <div class="copy">
-          <h3 data-t="freeConsult">Primeira consulta gratuita de 30 minutos</h3>
-          <p data-t="freeConsultText">Um primeiro encontro para conversarmos sobre o que trouxe você até aqui e esclarecer suas dúvidas sobre o atendimento.</p>
-          <h3 data-t="ask">Mande uma mensagem</h3>
-          <p data-t="askText">Um “Olá, gostaria de saber sobre os atendimentos” já é suficiente. Você pode deixar os detalhes pessoais para a sessão.</p>
-          <h3 data-t="arrange">Combine os detalhes</h3>
-          <p data-t="arrangeText">Conversamos sobre horários, valores e formato do atendimento. Você decide se quer marcar um primeiro encontro.</p>
-          <h3 data-t="meet">Comece pelo que trouxe você aqui</h3>
-          <p data-t="meetText">Uma escolha que está difícil, uma conversa recente ou algo que vem se repetindo pode ser o ponto de partida para pensarmos juntos no caminho a seguir.</p>
+          <div class="first-consultation">
+            <h3 data-t="freeConsult">Primeira consulta gratuita de 30 minutos</h3>
+            <p data-t="freeConsultText">Uma conversa inicial para esclarecer suas dúvidas e conhecer o atendimento.</p>
+          </div>
+          <ol class="conversation-steps" aria-label="Como funciona a primeira conversa">
+            <li><span class="step-number" aria-hidden="true">01</span><span class="step-title" data-t="stepMessage">Fale comigo</span><span class="step-copy" data-t="stepMessageText">Um “olá” basta.</span></li>
+            <li><span class="step-number" aria-hidden="true">02</span><span class="step-title" data-t="stepDetails">Alinhamos os detalhes</span><span class="step-copy" data-t="stepDetailsText">Horários, valores e formato.</span></li>
+            <li><span class="step-number" aria-hidden="true">03</span><span class="step-title" data-t="stepStart">Primeiro encontro</span><span class="step-copy" data-t="stepStartText">Comece pelo que importa para você.</span></li>
+          </ol>
           <a class="cta" href="https://wa.me/557196422244?text=Ol%C3%A1%2C%20Sarah%21%20Gostaria%20de%20saber%20mais%20sobre%20os%20atendimentos%20e%20como%20funciona%20a%20primeira%20conversa." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#whatsapp"/></svg><span data-t="cta">Conversar com Sarah</span></a>
         </div>
       </div>
