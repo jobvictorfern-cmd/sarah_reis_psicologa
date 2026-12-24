@@ -473,3 +473,14 @@ header.wrap::before{border-bottom:0}
   footer .logo img{width:2.15rem;height:2.15rem}
   footer p{font-size:.73rem}
 }
+
+/* Aproveita toda a largura da faixa de identificação no rodapé mobile. */
+@media(max-width:740px){
+  footer .foot>div:first-child{width:100%;min-width:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:1rem}
+  footer .foot>div:first-child .logo{min-width:0;width:auto}
+  footer .foot>div:first-child p{justify-self:end;border:1px solid rgba(245,222,203,.24);border-radius:999px;padding:.42rem .7rem;color:rgba(255,245,235,.86);letter-spacing:.03em}
+}
+@media(max-width:360px){
+  footer .foot>div:first-child{gap:.65rem}
+  footer .foot>div:first-child p{padding:.38rem .52rem}
+}
