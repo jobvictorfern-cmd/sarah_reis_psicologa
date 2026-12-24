@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#41251b">
   <link rel="icon" href="images/simbolo.svg">
   <link rel="preload" href="fonts/DMSans_400Regular.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
   <script defer src="script.js?v=11"></script>
 </head>
 <body data-page="office" id="inicio">
@@ -83,8 +83,17 @@
       </div>
     </section>
     <section class="wrap office-google" aria-labelledby="google-title">
-      <div><p class="office-google-kicker">Conheça também</p><h2 id="google-title">Encontre no Google</h2><p>Em breve, o perfil do consultório estará disponível aqui.</p></div>
-      <div class="office-google-link"><span>Prévia · link de exemplo</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Salvador+Shopping" target="_blank" rel="noopener noreferrer">Ver Salvador Shopping no Google Maps <span aria-hidden="true">↗</span></a><small>Este exemplo não indica o endereço do consultório.</small></div>
+      <div class="office-location-copy">
+        <p class="office-google-kicker">Como chegar</p>
+        <h2 id="google-title">Encontre no mapa</h2>
+        <p>Prévia com o Salvador Shopping. O endereço do consultório será adicionado aqui.</p>
+        <div class="office-route-links">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Salvador+Shopping%2C+Salvador+BA" target="_blank" rel="noopener noreferrer">Traçar rota no Google Maps ↗</a>
+          <a href="https://www.waze.com/ul?q=Salvador%20Shopping%2C%20Salvador%20BA&amp;navigate=yes" target="_blank" rel="noopener noreferrer">Traçar rota no Waze ↗</a>
+        </div>
+        <small>Local de exemplo: não indica o endereço do consultório.</small>
+      </div>
+      <div class="office-map"><iframe title="Mapa de exemplo: Salvador Shopping" src="https://maps.google.com/maps?q=Salvador%20Shopping%2C%20Salvador%20BA&amp;output=embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
     </section>
   </main>
   <footer>
