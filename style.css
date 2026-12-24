@@ -512,3 +512,9 @@ header.wrap::before{border-bottom:0}
 @media(max-width:740px){
   .steps .conversation-steps li{grid-template-columns:1.45rem minmax(0,1fr);gap:.18rem .55rem}
 }
+
+/* Ajuste do espaçamento da assinatura do cabeçalho. */
+@media(min-width:1201px){header .logo small{letter-spacing:.33em}}
+@media(min-width:471px) and (max-width:1200px){header .logo small{letter-spacing:.29em}}
+@media(min-width:376px) and (max-width:470px){header .logo small{letter-spacing:.25em}}
+@media(max-width:375px){header .logo small{letter-spacing:.19em}}
