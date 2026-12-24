@@ -296,3 +296,18 @@ footer .direct a{overflow-wrap:anywhere}
  .cover .actions{flex-direction:column;align-items:flex-start;gap:1rem}
 }
 
+
+/* Mantém o cabeçalho visível durante a navegação. */
+html{scroll-padding-top:6.5rem}
+header.wrap{position:sticky;top:0;z-index:10;background:var(--paper)}
+header.wrap::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:var(--paper);border-bottom:1px solid var(--hairline);pointer-events:none}
+@media(max-width:1020px){html{scroll-padding-top:5.5rem}}
+
+/* Barra de rolagem nas cores da identidade visual. */
+html{scrollbar-width:thin;scrollbar-color:#834531 #e8ded2}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:#e8ded2}
+::-webkit-scrollbar-thumb{background:#834531;border:3px solid #e8ded2;border-radius:999px}
+::-webkit-scrollbar-thumb:hover{background:#5c2d22}
+::-webkit-scrollbar-corner{background:#e8ded2}
+
