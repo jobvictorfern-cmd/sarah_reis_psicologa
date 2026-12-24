@@ -409,3 +409,11 @@ header.wrap{border-bottom:0}
 .contact .related .how{margin:0}
 .contact>img{border-radius:.5rem;box-shadow:1rem 1rem 0 #e8ded2}
 @media(max-width:740px){.contact{gap:2.5rem}.contact .copy>.cta{width:100%}.contact h2{margin-top:2rem}.contact>img{box-shadow:.55rem .55rem 0 #e8ded2}}
+
+/* Estados de interação da página de contato */
+@media(hover:hover){
+ .contact .copy>.cta:hover{transform:none;background:var(--wine);box-shadow:0 4px 14px #5c2d2228}
+ .contact .direct a:hover{color:var(--wine);background:#eee2d5;border-bottom-color:var(--clay)}
+ .contact .related .how:hover{color:var(--wine);border-bottom-color:var(--wine)}
+}
+.contact .direct a:focus-visible,.contact .related a:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
