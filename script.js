@@ -215,8 +215,6 @@ function translate(code) {
   $('#language span').textContent = code.toUpperCase();
   langButton.setAttribute('aria-label',content.language + ' · ' + code.toUpperCase());
   all('[data-lang]').forEach(btn => btn.setAttribute('aria-pressed',String(btn.dataset.lang === code)));
-  // Nenhuma informação sobre a seção aberta é enviada ao WhatsApp.
-  all('.cta').forEach(link => link.href = 'https://wa.me/5571987210442?text=' + encodeURIComponent(content.message));
   try { localStorage.setItem('sarah-escolhas-language', code); } catch {}
 }
 const thumbs = all('.thumbs button');
