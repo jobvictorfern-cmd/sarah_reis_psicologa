@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dúvidas | Sarah Reis</title>
+  <meta name="description" content="Como saber qual atendimento escolher?" data-desc="q3">
+  <meta name="theme-color" content="#41251b">
+  <link rel="icon" href="images/simbolo.svg">
+  <link rel="preload" href="fonts/DMSans_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="faq" id="inicio">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="whatsapp" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.65" d="M6.9 20.2 2.2 21.5l1.3-4.8a9.7 9.7 0 1 1 3.4 3.5Z"/>
+      <path fill="currentColor" d="M8.5 6.7c.4 0 .6.2.8.6l1 2.2c.1.3.1.5-.1.8l-.8 1c-.2.2-.1.4 0 .6q1.5 2.3 3.8 3.1c.3.1.5.1.7-.2l1-1.2c.2-.3.4-.3.8-.2l2.2 1c.4.2.5.3.4.8-.2 1.7-1.6 2.7-3.5 2.4-3.1-.6-6.2-3.1-7.8-5.8-1.3-2.3-.4-4 .4-4.8.3-.3.6-.3 1.1-.3Z"/>
+    </symbol>
+  </svg>
+
+  <a href="#principal" class="skip" data-t="skip">Pular para o conteúdo</a>
+  <header class="wrap">
+      <a href="index.html" class="logo">
+        <img width="50" height="52" src="images/simbolo.svg" alt="">
+        <span>Sarah Reis<small data-t="role">Psicóloga clínica</small></span>
+      </a>
+      <nav id="nav" data-label="nav" aria-label="Menu principal">
+        <a data-t="home" href="index.html">Início</a>
+        <a data-t="services" href="atendimentos.html">Atendimentos</a>
+        <a data-t="about" href="sobre.html">Sobre mim</a>
+        <a data-t="office" href="consultorio.html">Consultório</a>
+        <a data-t="faq" href="duvidas.html" aria-current="page">Dúvidas</a>
+        <a data-t="contact" href="contato.html" class="mobile-contact">Contato</a>
+      </nav>
+      <div class="tools">
+        <div class="language" hidden>
+          <button type="button" id="language" aria-label="Idioma" data-label="language" aria-expanded="false" aria-controls="choices">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
+            <span>PT</span>
+            <svg width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m2 2 5 5 5-5"/></svg>
+          </button>
+          <div id="choices" hidden>
+            <button type="button" lang="pt-BR" data-lang="pt">Português</button>
+            <button type="button" lang="en" data-lang="en">English</button>
+            <button type="button" lang="es" data-lang="es">Español</button>
+            <button type="button" lang="fr" data-lang="fr">Français</button>
+          </div>
+        </div>
+        <a data-t="contact" href="contato.html" class="outline">Contato</a>
+        <button type="button" id="menu" data-label="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><i></i><i></i></button>
+      </div>
+  </header>
+  <main id="principal">
+    <section class="wrap chapter split faq">
+      <div><h1 data-t="faqTitle">Dúvidas frequentes</h1></div>
+      <div>        <details><summary><span data-t="q1">A orientação profissional também serve para quem já começou um curso?</span><i class="plus" aria-hidden="true"></i></summary><p data-t="a1">Sim. Podemos explorar o que mudou desde a escolha inicial, distinguir dificuldades do curso de dúvidas sobre a profissão e considerar outras possibilidades.</p></details>
+        <details><summary><span data-t="q2">Posso procurar terapia mesmo sem saber se quero me separar?</span><i class="plus" aria-hidden="true"></i></summary><p data-t="a2">Sim. A própria dúvida pode ser o motivo da primeira conversa. Podemos falar do que você sente, do que pesa na relação e dos seus limites. A decisão é sua.</p></details>
+        <details><summary><span data-t="q3">Como saber qual atendimento escolher?</span><i class="plus" aria-hidden="true"></i></summary><p data-t="a3">A orientação profissional se concentra nas escolhas de estudo e trabalho. A psicoterapia abre espaço para questões mais amplas da sua vida. Se as duas coisas se misturam, podemos conversar sobre isso no primeiro encontro.</p></details>
+        <details><summary><span data-t="q4">Como consultar valores e horários?</span><i class="plus" aria-hidden="true"></i></summary><p data-t="a4">Fale comigo por WhatsApp ou e-mail para consultar os valores e horários disponíveis. O agendamento é confirmado diretamente comigo.</p></details>
+        <details><summary><span data-t="q5">Preciso contar minha história pelo WhatsApp?</span><i class="plus" aria-hidden="true"></i></summary><p data-t="askText">Um “Olá, gostaria de saber sobre os atendimentos” já é suficiente. Você pode deixar os detalhes pessoais para a sessão.</p></details>
+        <details><summary><span data-t="q6">Sobre o que posso falar na primeira sessão?</span><i class="plus" aria-hidden="true"></i></summary><p data-t="meetText">Uma escolha que está difícil, uma conversa recente ou algo que vem se repetindo pode ser o ponto de partida para pensarmos juntos no caminho a seguir.</p></details>
+
+        <div class="more"><h2 data-t="other">Ainda tem dúvidas?</h2><a data-t="talk" href="contato.html" class="how">Falar comigo</a></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <div><a href="index.html" class="logo">
+        <img width="50" height="52" src="images/simbolo.svg" alt="">
+        <span>Sarah Reis<small data-t="role">Psicóloga clínica</small></span>
+      </a>
+        <p>CRP 03/28385</p>
+      </div>
+      <div><h2 data-t="pages">Páginas</h2><div class="sitemap">
+        <a data-t="home" href="index.html">Início</a>
+        <a data-t="services" href="atendimentos.html">Atendimentos</a>
+        <a data-t="about" href="sobre.html">Sobre mim</a>
+        <a data-t="office" href="consultorio.html">Consultório</a>
+        <a data-t="faq" href="duvidas.html" aria-current="page">Dúvidas</a>
+        <a data-t="contact" href="contato.html">Contato</a>
+      </div></div>
+      <div><h2 data-t="contact">Contato</h2><div class="direct"><a href="tel:+5571987210442">+55 (71) 98721-0442</a><a href="mailto:sarahreis.psicologia@hotmail.com">sarahreis.psicologia@hotmail.com</a></div></div>
+    </div>
+  </footer>
+</body>
+</html>

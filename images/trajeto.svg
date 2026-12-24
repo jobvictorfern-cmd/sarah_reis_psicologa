@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 300" fill="none">
+ <g stroke="#ffdfb9" stroke-width="1.2">
+ <path opacity=".85" d="M6 301C114 203 215 200 347 229C505 264 534 40 394 123C278 192 564 260 755 12"/>
+ <path opacity=".48" d="M55 302C202 201 254 258 380 246C528 232 516 96 428 98C254 102 547 326 760 45"/>
+ </g>
+ <path id="spark" d="M0-28 2-5 14-14 5-2 26 0 5 2 14 14 2 5 0 28-2 5-14 14-5 2-26 0-5-2-14-14-2-5Z" fill="#ffdfb9" transform="translate(604 140)"/>
+</svg>
