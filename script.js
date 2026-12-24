@@ -238,6 +238,9 @@ function showPhoto(index) {
   image.src = selected.querySelector('img').src;
   image.alt = selected.getAttribute('aria-label');
   $('.gallery figcaption').textContent = image.alt;
+  const upcoming = thumbs[(photoIndex + 1) % thumbs.length].querySelector('img').src;
+  const previous = thumbs[(photoIndex - 1 + thumbs.length) % thumbs.length].querySelector('img').src;
+  [upcoming, previous].forEach(src => { const preload = new Image(); preload.src = src; });
   thumbs.forEach(btn => btn.setAttribute('aria-pressed',String(btn === selected)));
   const strip = selected.parentElement;
   strip.scrollTo({left: strip.scrollLeft + selected.getBoundingClientRect().left - strip.getBoundingClientRect().left, behavior: 'smooth'});
