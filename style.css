@@ -394,3 +394,6 @@ header .logo img{animation:logo-reveal .9s ease-out both;transform-origin:center
 @media(hover:hover){header .logo:hover img{transform:scale(1.07)}}
 
 
+
+header .logo img{animation:none;transition:none}
+header .logo:hover img{transform:none}
