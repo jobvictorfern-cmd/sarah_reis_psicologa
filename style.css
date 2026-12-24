@@ -384,3 +384,6 @@ a,button,summary,details,svg,i{-webkit-tap-highlight-color:transparent}
 
 
 @media(max-width:740px){footer .footer-pages{display:none}}
+
+.cover .intro span{display:block}
+.cover .intro span+span{margin-top:.45em}
