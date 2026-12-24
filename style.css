@@ -363,3 +363,22 @@ html,body{overflow-x:clip}
 a,button,summary{-webkit-tap-highlight-color:transparent}
 
 html,a,button,summary,details,svg,i{-webkit-tap-highlight-color:transparent}
+
+/* Apresentação dos atendimentos */
+.paths{background:#f3eade}
+.options{gap:1.25rem;padding-block:clamp(3rem,5vw,5rem)}
+.path,.path:first-child,.path:last-child{position:relative;display:grid;grid-template-columns:4.5rem minmax(0,1fr);gap:1.4rem;align-items:start;padding:clamp(1.5rem,2.5vw,2.5rem);border:1px solid #b4826640;border-radius:.75rem;background:#faf6ef;transition:background-color .2s,border-color .2s,transform .2s}
+.path:hover{background:#fffaf4;border-color:#9d604280;transform:translateY(-3px)}
+.path img{width:4.25rem;margin:0}
+.path h2{font-size:clamp(1.5rem,2vw,2.15rem);margin-bottom:.6rem}
+.path p{color:#594b43;line-height:1.65}
+.path .how{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.3rem;color:var(--clay);font-weight:400}
+.path .how::after{content:'→';transition:transform .2s}
+.path:hover .how::after{transform:translateX(4px)}
+@media(max-width:740px){.options{grid-template-columns:1fr;gap:.85rem;padding-block:2.5rem}.path,.path:first-child,.path:last-child{grid-template-columns:3rem minmax(0,1fr);gap:1rem;padding:1.35rem;border:1px solid #b4826640}.path img{width:3rem}.path h2{font-size:clamp(1.35rem,5.6vw,1.75rem)}.path .how{margin-top:1rem}}
+@media(max-width:375px){.path,.path:first-child,.path:last-child{grid-template-columns:2.6rem minmax(0,1fr);gap:.8rem;padding:1.1rem}.path img{width:2.6rem}}
+@media(prefers-reduced-motion:reduce){.path,.path img,.path .how::after{transition:none}.path:hover,.path:hover img,.path:hover .how::after{transform:none}}
+/* Impede o brilho de toque em controles e em seus elementos internos. */
+html{-webkit-tap-highlight-color:transparent}
+a,button,summary,details,svg,i{-webkit-tap-highlight-color:transparent}
+
