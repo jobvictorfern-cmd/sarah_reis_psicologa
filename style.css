@@ -580,3 +580,7 @@ a.how:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 
 /* Protege a leitura do menu enquanto o conteúdo passa por trás. */
 body[data-page="home"] header.wrap.header-scrolled:not(.header-light)::before{background:#3c2119;transition:background .2s ease}
+
+/* Destaca a miniatura ativa sem contorno. */
+.office .thumbs button{opacity:.58;transition:opacity .2s ease}
+.office .thumbs button[aria-pressed=true],.office .thumbs button:hover,.office .thumbs button:focus-visible{opacity:1}

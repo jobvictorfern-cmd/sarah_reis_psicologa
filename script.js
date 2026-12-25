@@ -233,13 +233,15 @@ const thumbs = all('.thumbs button');
 let photoIndex = 0;
 let photoChangeRequest = 0;
 let thumbnailScrollFrame;
-function scrollThumbnailIntoView(strip, selected) {
+function scrollThumbnailIntoView(strip, selected, wrapped) {
   if (thumbnailScrollFrame) cancelAnimationFrame(thumbnailScrollFrame);
   const start = strip.scrollLeft;
-  const target = start + selected.getBoundingClientRect().left - strip.getBoundingClientRect().left;
+  const desired = start + selected.getBoundingClientRect().left - strip.getBoundingClientRect().left;
+  const target = Math.max(0, Math.min(desired, strip.scrollWidth - strip.clientWidth));
   const distance = target - start;
   if (Math.abs(distance) < 1) return;
-  const duration = Math.min(650, Math.max(220, Math.abs(distance) * .65));
+  if (wrapped) { strip.scrollLeft = target; return; }
+  const duration = 360;
   const started = performance.now();
   const move = (now) => {
     const progress = Math.min((now - started) / duration, 1);
@@ -250,6 +252,7 @@ function scrollThumbnailIntoView(strip, selected) {
   thumbnailScrollFrame = requestAnimationFrame(move);
 }
 function showPhoto(index) {
+  const wrapped = index < 0 || index >= thumbs.length;
   photoIndex = (index + thumbs.length) % thumbs.length;
   const selected = thumbs[photoIndex];
   const image = $('.gallery img');
@@ -283,7 +286,7 @@ function showPhoto(index) {
   [upcoming, previous].forEach(src => { const preload = new Image(); preload.src = src; });
   thumbs.forEach(btn => btn.setAttribute('aria-pressed',String(btn === selected)));
   const strip = selected.parentElement;
-  scrollThumbnailIntoView(strip, selected);
+  scrollThumbnailIntoView(strip, selected, wrapped);
 }
 if (thumbs.length) {
   $('.selector').hidden = $('.gallery-controls').hidden = false;
