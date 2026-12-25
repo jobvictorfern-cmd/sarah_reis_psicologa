@@ -231,13 +231,28 @@ function translate(code) {
 }
 const thumbs = all('.thumbs button');
 let photoIndex = 0;
+let photoChangeTimer;
 function showPhoto(index) {
   photoIndex = (index + thumbs.length) % thumbs.length;
   const selected = thumbs[photoIndex];
   const image = $('.gallery img');
-  image.src = selected.querySelector('img').src;
-  image.alt = selected.getAttribute('aria-label');
-  $('.gallery figcaption').textContent = image.alt;
+  const source = selected.querySelector('img').src;
+  const caption = selected.getAttribute('aria-label');
+  clearTimeout(photoChangeTimer);
+  const setPhoto = () => {
+    image.src = source;
+    image.alt = caption;
+    $('.gallery figcaption').textContent = caption;
+  };
+  if (image.src === source) {
+    setPhoto();
+  } else {
+    image.classList.add('is-switching');
+    photoChangeTimer = setTimeout(() => {
+      setPhoto();
+      requestAnimationFrame(() => image.classList.remove('is-switching'));
+    }, 150);
+  }
   const upcoming = thumbs[(photoIndex + 1) % thumbs.length].querySelector('img').src;
   const previous = thumbs[(photoIndex - 1 + thumbs.length) % thumbs.length].querySelector('img').src;
   [upcoming, previous].forEach(src => { const preload = new Image(); preload.src = src; });

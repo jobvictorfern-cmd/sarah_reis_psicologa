@@ -545,3 +545,10 @@ header.wrap::before{border-bottom:0}
   footer .footer-pages{display:none}
   footer .foot>div:last-child{grid-column:2}
 }
+
+/* Seleção sem contorno marrom e transição suave na galeria. */
+.office .thumbs{scroll-behavior:smooth}
+.office .thumbs button[aria-pressed=true]{outline:none;outline-offset:0;box-shadow:none}
+.office .thumbs button[aria-pressed=true]:focus-visible{outline:2px solid var(--coffee);outline-offset:3px;box-shadow:0 0 0 4px var(--paper),0 0 0 6px var(--coffee)}
+.office .gallery>img{transition:opacity .2s ease,transform .28s ease;will-change:opacity}
+.office .gallery>img.is-switching{opacity:.35;transform:scale(.995)}
