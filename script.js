@@ -232,6 +232,23 @@ function translate(code) {
 const thumbs = all('.thumbs button');
 let photoIndex = 0;
 let photoChangeTimer;
+let thumbnailScrollFrame;
+function scrollThumbnailIntoView(strip, selected) {
+  if (thumbnailScrollFrame) cancelAnimationFrame(thumbnailScrollFrame);
+  const start = strip.scrollLeft;
+  const target = start + selected.getBoundingClientRect().left - strip.getBoundingClientRect().left;
+  const distance = target - start;
+  if (Math.abs(distance) < 1) return;
+  const duration = Math.min(650, Math.max(220, Math.abs(distance) * .65));
+  const started = performance.now();
+  const move = (now) => {
+    const progress = Math.min((now - started) / duration, 1);
+    strip.scrollLeft = start + distance * (1 - Math.pow(1 - progress, 3));
+    if (progress < 1) thumbnailScrollFrame = requestAnimationFrame(move);
+    else thumbnailScrollFrame = 0;
+  };
+  thumbnailScrollFrame = requestAnimationFrame(move);
+}
 function showPhoto(index) {
   photoIndex = (index + thumbs.length) % thumbs.length;
   const selected = thumbs[photoIndex];
@@ -258,7 +275,7 @@ function showPhoto(index) {
   [upcoming, previous].forEach(src => { const preload = new Image(); preload.src = src; });
   thumbs.forEach(btn => btn.setAttribute('aria-pressed',String(btn === selected)));
   const strip = selected.parentElement;
-  strip.scrollTo({left: strip.scrollLeft + selected.getBoundingClientRect().left - strip.getBoundingClientRect().left, behavior: 'smooth'});
+  scrollThumbnailIntoView(strip, selected);
 }
 if (thumbs.length) {
   $('.selector').hidden = $('.gallery-controls').hidden = false;
