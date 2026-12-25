@@ -564,3 +564,16 @@ a.how::after{content:'→';font-size:1.1em;line-height:1;transition:transform .2
 .cover a.how{color:var(--light);border-color:rgba(255,249,239,.75)}
 @media(hover:hover){a.how:hover,.copy a.how:hover,.more a.how:hover,.contact .related a.how:hover{background:var(--wine);border-color:var(--wine);color:var(--light)}.cover a.how:hover{background:var(--light);border-color:var(--light);color:var(--wine)}a.how:hover::after{transform:translateX(3px)}}
 a.how:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+
+/* Tipografia mais equilibrada em telas pequenas. */
+@media(max-width:740px){
+ h1{font-size:clamp(2.25rem,8.5vw,3.4rem)}
+ .hero h1{font-size:min(10vw,4rem)}
+ .hero h1:lang(es),.hero h1:lang(fr){font-size:min(9vw,3.8rem)}
+ h2{font-size:clamp(2rem,7.5vw,3rem)}
+ h3{font-size:clamp(1.3rem,5vw,1.7rem)}
+ .path h2{font-size:clamp(1.28rem,5vw,1.6rem)}
+ .mobile-explore h2{font-size:clamp(1.8rem,7vw,2.35rem)}
+ .intro{font-size:1rem}
+ a.how,.cta{font-size:.9rem}
+}
