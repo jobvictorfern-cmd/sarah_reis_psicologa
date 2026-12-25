@@ -518,3 +518,15 @@ header.wrap::before{border-bottom:0}
 @media(min-width:471px) and (max-width:1200px){header .logo small{letter-spacing:.29em}}
 @media(min-width:376px) and (max-width:470px){header .logo small{letter-spacing:.25em}}
 @media(max-width:375px){header .logo small{letter-spacing:.19em}}
+
+/* Rodapé desktop mais compacto e organizado. */
+@media(min-width:1021px){
+  footer{padding-block:3.5rem}
+  footer .foot{grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);grid-template-areas:"brand pages" "brand contact";grid-template-rows:auto auto;gap:1.25rem clamp(3rem,6vw,6rem);align-items:start}
+  footer .foot>div:first-child{grid-area:brand;padding:0;align-self:center}
+  footer .foot>.footer-pages{grid-area:pages;border:0;padding:0}
+  footer .foot>div:last-child{grid-area:contact;border:0;border-top:1px solid rgba(245,222,203,.18);padding:1.1rem 0 0}
+  footer h2{margin-bottom:.9rem}
+  footer .sitemap{grid-template-columns:repeat(3,minmax(0,max-content));gap:.55rem 2rem}
+  footer .direct{flex-direction:row;flex-wrap:wrap;gap:.5rem 2rem}
+}
