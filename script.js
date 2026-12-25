@@ -231,7 +231,7 @@ function translate(code) {
 }
 const thumbs = all('.thumbs button');
 let photoIndex = 0;
-let photoChangeTimer;
+let photoChangeRequest = 0;
 let thumbnailScrollFrame;
 function scrollThumbnailIntoView(strip, selected) {
   if (thumbnailScrollFrame) cancelAnimationFrame(thumbnailScrollFrame);
@@ -255,21 +255,29 @@ function showPhoto(index) {
   const image = $('.gallery img');
   const source = selected.querySelector('img').src;
   const caption = selected.getAttribute('aria-label');
-  clearTimeout(photoChangeTimer);
-  const setPhoto = () => {
+  const request = ++photoChangeRequest;
+  const nextImage = new Image();
+  nextImage.src = source;
+  const applyPhoto = () => {
+    if (request !== photoChangeRequest || image.src === source) return;
+    const gallery = image.parentElement;
+    gallery.querySelector('.gallery-previous')?.remove();
+    const previous = image.cloneNode();
+    previous.classList.add('gallery-previous');
+    previous.removeAttribute('id');
+    previous.alt = '';
+    previous.setAttribute('aria-hidden', 'true');
+    gallery.appendChild(previous);
     image.src = source;
     image.alt = caption;
     $('.gallery figcaption').textContent = caption;
+    requestAnimationFrame(() => requestAnimationFrame(() => previous.classList.add('is-fading')));
+    previous.addEventListener('transitionend', () => previous.remove(), {once:true});
+    setTimeout(() => previous.remove(), 500);
   };
-  if (image.src === source) {
-    setPhoto();
-  } else {
-    image.classList.add('is-switching');
-    photoChangeTimer = setTimeout(() => {
-      setPhoto();
-      requestAnimationFrame(() => image.classList.remove('is-switching'));
-    }, 150);
-  }
+  if (nextImage.decode) nextImage.decode().then(applyPhoto, applyPhoto);
+  else if (nextImage.complete) applyPhoto();
+  else { nextImage.onload = applyPhoto; nextImage.onerror = applyPhoto; }
   const upcoming = thumbs[(photoIndex + 1) % thumbs.length].querySelector('img').src;
   const previous = thumbs[(photoIndex - 1 + thumbs.length) % thumbs.length].querySelector('img').src;
   [upcoming, previous].forEach(src => { const preload = new Image(); preload.src = src; });

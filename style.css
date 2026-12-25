@@ -552,3 +552,8 @@ header.wrap::before{border-bottom:0}
 .office .thumbs button[aria-pressed=true]:focus-visible{outline:2px solid var(--coffee);outline-offset:3px;box-shadow:0 0 0 4px var(--paper),0 0 0 6px var(--coffee)}
 .office .gallery>img{transition:opacity .2s ease,transform .28s ease;will-change:opacity}
 .office .gallery>img.is-switching{opacity:.35;transform:scale(.995)}
+
+/* Sobrepõe a foto anterior para uma transição sem clarão. */
+.office .gallery{position:relative}
+.office .gallery>img.gallery-previous{position:absolute;top:0;left:0;pointer-events:none;opacity:1;transition:opacity .32s ease;z-index:1}
+.office .gallery>img.gallery-previous.is-fading{opacity:0}
