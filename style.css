@@ -530,3 +530,18 @@ header.wrap::before{border-bottom:0}
   footer .sitemap{grid-template-columns:repeat(3,minmax(0,max-content));gap:.55rem 2rem}
   footer .direct{flex-direction:row;flex-wrap:wrap;gap:.5rem 2rem}
 }
+
+/* Rodapé sem a coluna de páginas. */
+@media(min-width:1021px){
+  footer .foot{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);grid-template-areas:"brand contact";grid-template-rows:auto;gap:clamp(3rem,8vw,8rem);align-items:center}
+  footer .foot>div:first-child{grid-area:brand;align-self:center}
+  footer .foot>div:last-child{grid-area:contact;border-top:0;border-left:1px solid rgba(245,222,203,.18);padding:.25rem 0 .25rem clamp(2rem,4vw,4rem)}
+  footer h2{margin-bottom:1rem}
+  footer .direct{flex-direction:column;gap:.65rem}
+}
+@media(min-width:741px) and (max-width:1020px){
+  footer .foot{grid-template-columns:1fr 1fr}
+  footer .foot>div:first-child{grid-column:1/-1}
+  footer .footer-pages{display:none}
+  footer .foot>div:last-child{grid-column:2}
+}
