@@ -577,3 +577,6 @@ a.how:focus-visible{outline:2px solid currentColor;outline-offset:4px}
  .intro{font-size:1rem}
  a.how,.cta{font-size:.9rem}
 }
+
+/* Protege a leitura do menu enquanto o conteúdo passa por trás. */
+body[data-page="home"] header.wrap.header-scrolled:not(.header-light)::before{background:#3c2119;transition:background .2s ease}
